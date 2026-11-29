@@ -22,7 +22,7 @@ Um pacote é um diretório no formato `packages/world/<nome>/`, com um
 `package.yaml` descrevendo seu conteúdo ao lado do resultado
 compilado. Veja [Pacotes](/pt-br/guide/packages) para o esquema. Como esse diretório é produzido depende do sistema de build.
 
-**Projetos CMake** são construídos contra `$PS2DEV/cmake/ps2dev.cmake`
+**Projetos CMake** são construídos contra `<sdk>/cmake/ps2-ee-gcc.cmake`
 como arquivo de toolchain (instalado automaticamente pelo `ps2build
 update`), com `CMAKE_INSTALL_PREFIX` definido como
 `packages/world/<nome>`. Um `package.yaml` é escrito à mão

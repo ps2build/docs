@@ -78,7 +78,7 @@ include path de cualquier target. `headers: [common]` no se necesita ni se acept
 
 Consulta [Paquetes personalizados](/es/guide/custom-packages) para las
 dos formas soportadas: envolver un build de CMake existente contra
-`ps2dev.cmake`, o escribir un par nativo `ps2.yaml` + `package.yaml`
+`ps2-ee-gcc.cmake`, o escribir un par nativo `ps2.yaml` + `package.yaml`
 reflejando la lista de objetos de tu Makefile anterior. En ambos
 casos, `packages/world/<nombre>/` es lo que se comprime y se publica en
 un release, instalable por nombre como cualquier paquete de
