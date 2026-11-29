@@ -34,8 +34,8 @@ O original instala tudo em uma única árvore compartilhada
 Aqui, cada pacote tem seu próprio diretório:
 
 ```
-$PS2DEV/packages/core/<nome>/
-$PS2DEV/packages/world/<nome>/
+<sdk>/packages/core/<nome>/
+<sdk>/packages/world/<nome>/
 ```
 
 Cada um carrega seu próprio `package.yaml`, e `libs:` resolve um

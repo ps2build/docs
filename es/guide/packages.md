@@ -1,6 +1,9 @@
 # Paquetes
 
-Cada paquete instalado vive en `$PS2DEV/packages/<tier>/<name>/` -
+`<sdk>` es la carpeta del SDK: `$HOME/.local/share/ps2build` en Linux y macOS,
+`%LOCALAPPDATA%\ps2build` en Windows.
+
+Cada paquete instalado vive en `<sdk>/packages/<tier>/<name>/` -
 `core` o `world` - con un `package.yaml` que describe lo que ofrece:
 
 ```yaml
@@ -22,7 +25,7 @@ Referéncialo desde un target de `ps2.yaml` igual que un `ee_lib` definido en el
 libs: [kernel, png, freetype]
 ```
 
-`ps2build` resuelve cada nombre contra `$PS2DEV/packages/{core,world}`,
+`ps2build` resuelve cada nombre contra `<sdk>/packages/{core,world}`,
 y añade los `include_dirs` y el archivo del paquete a
 la compilación. No hacen falta flags `-I` ni `-L`.
 

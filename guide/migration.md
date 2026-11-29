@@ -34,8 +34,8 @@ Upstream installs everything into one shared tree
 Here, each package has its own directory:
 
 ```
-$PS2DEV/packages/core/<name>/
-$PS2DEV/packages/world/<name>/
+<sdk>/packages/core/<name>/
+<sdk>/packages/world/<name>/
 ```
 
 Each one carries its own `package.yaml`, and `libs:` resolves a

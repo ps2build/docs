@@ -48,7 +48,7 @@ ps2build component add llvm-toolchain
 
 After that, `ps2build update` keeps it up to date with the other components.
 
-It is available for Windows x64 and Linux x64.
+It is available for Windows x64, Linux x64 and macOS on Apple silicon.
 
 ## Packages
 
