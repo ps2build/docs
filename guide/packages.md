@@ -1,6 +1,9 @@
 # Packages
 
-Every installed package lives at `$PS2DEV/packages/<tier>/<name>/` -
+`<sdk>` is the SDK folder: `$HOME/.local/share/ps2build` on Linux and macOS,
+`%LOCALAPPDATA%\ps2build` on Windows.
+
+Every installed package lives at `<sdk>/packages/<tier>/<name>/` -
 `core` or `world` - with a `package.yaml` describing what it offers:
 
 ```yaml
@@ -22,7 +25,7 @@ Reference it from a `ps2.yaml` target the same way as an `ee_lib` defined in the
 libs: [kernel, png, freetype]
 ```
 
-`ps2build` resolves each name against `$PS2DEV/packages/{core,world}`,
+`ps2build` resolves each name against `<sdk>/packages/{core,world}`,
 adds the package's `include_dirs` and archive to the build. No `-I` or `-L` flags are needed.
 
 ## Artifact kinds

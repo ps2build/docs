@@ -52,4 +52,4 @@ Solo lectura:
 No es solo lectura:
 
 - **`build_project`** - ejecuta una compilación y devuelve errores y advertencias ya interpretados
-- **`install_project`** - compila, y luego instala el resultado en `$PS2DEV/packages`
+- **`install_project`** - compila, y luego instala el resultado en `<sdk>/packages`

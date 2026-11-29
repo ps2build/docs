@@ -11,10 +11,10 @@ cover the packages `ps2build update` installs. Anything else, such as a library 
 ## Installing one
 
 Download the package's release zip and extract it to
-`$PS2DEV/packages/world/<name>/`, matching the `name:` its
+`<sdk>/packages/world/<name>/`, matching the `name:` its
 `package.yaml` declares. For example,
 [`ps2gl`](https://github.com/ps2build/ps2gl)'s release zip
-extracts to `$PS2DEV/packages/world/ps2gl/`. It can then be used in `libs:` like any `core` or `world` package.
+extracts to `<sdk>/packages/world/ps2gl/`. It can then be used in `libs:` like any `core` or `world` package.
 
 ## Packaging a library
 

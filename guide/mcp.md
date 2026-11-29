@@ -50,4 +50,4 @@ Read-only:
 Not read-only:
 
 - **`build_project`** - runs a build and returns parsed errors and warnings
-- **`install_project`** - builds, then installs the result into `$PS2DEV/packages`
+- **`install_project`** - builds, then installs the result into `<sdk>/packages`

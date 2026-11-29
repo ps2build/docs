@@ -35,8 +35,8 @@ headers y archives de todos los paquetes juntos. Aquí cada
 paquete tiene su propio directorio:
 
 ```
-$PS2DEV/packages/core/<nombre>/
-$PS2DEV/packages/world/<nombre>/
+<sdk>/packages/core/<nombre>/
+<sdk>/packages/world/<nombre>/
 ```
 
 Cada uno lleva su propio `package.yaml`, y `libs:` resuelve un paquete
