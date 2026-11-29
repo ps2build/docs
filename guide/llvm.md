@@ -39,12 +39,14 @@ ps2build build --toolchain llvm
 
 ## Install
 
-The first build asks to install the toolchain if it is missing. To install or
-update it yourself:
+The first build asks to install the toolchain if it is missing. To install it
+yourself:
 
 ```bash
-ps2build update llvm-toolchain
+ps2build component add llvm-toolchain
 ```
+
+After that, `ps2build update` keeps it up to date with the other components.
 
 It is available for Windows x64 and Linux x64.
 
