@@ -73,7 +73,7 @@ path for every target, and `headers: [common]` is not accepted.
 ## Porting your own library
 
 See [Custom packages](/guide/custom-packages) for the two supported
-shapes: wrap an existing CMake build against `ps2dev.cmake`, or write a
+shapes: wrap an existing CMake build against `ps2-ee-gcc.cmake`, or write a
 native `ps2.yaml` and `package.yaml` that mirror your Makefile's object
 list. In both cases `packages/world/<name>/` is zipped and
 released, and installs by name like any `core` or `world` package.

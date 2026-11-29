@@ -73,7 +73,7 @@ path de todo target, e `headers: [common]` não é aceito.
 ## Portando sua própria biblioteca
 
 Veja [Pacotes personalizados](/pt-br/guide/custom-packages) para as duas formas
-suportadas: envolver um build CMake existente contra o `ps2dev.cmake`, ou escrever um
+suportadas: envolver um build CMake existente contra o `ps2-ee-gcc.cmake`, ou escrever um
 `ps2.yaml` e um `package.yaml` nativos que espelhem a lista de objetos do seu
 Makefile. Nos dois casos, `packages/world/<nome>/` é compactado e
 publicado, e é instalado por nome como qualquer pacote `core` ou `world`.
