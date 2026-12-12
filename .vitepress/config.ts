@@ -113,7 +113,7 @@ export default defineConfigWithTheme<ThemeConfig>({
               migration: 'Migrating from ps2sdk',
               mcpSetup: 'MCP setup',
               acknowledgements: 'Acknowledgements',
-            }).concat([{ text: 'LLVM toolchain', link: '/guide/llvm' }, { text: 'Making EE code faster', link: '/guide/optimization' }]),
+            }).concat([{ text: 'LLVM toolchain', link: '/guide/llvm' }, { text: 'Making EE code faster', link: '/guide/optimization' }, { text: 'vcl', link: '/guide/vcl' }]),
           },
           {
             text: 'PS2 architecture (beta)',
