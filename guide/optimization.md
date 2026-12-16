@@ -11,7 +11,7 @@ before it, and the early steps are enough for most games.
 ## 1. Pick an optimization level
 
 `ps2build` compiles EE code with `-O2` and IOP code with `-Os`. To change it,
-set `opt` on the target in `ps2.yaml`:
+set `opt` on the target in `ps2.yaml`. Write the level without `-O`:
 
 ```yaml
 targets:
@@ -19,18 +19,18 @@ targets:
     type: ee
     sources:
       - src/*.c
-    opt: -Os
+    opt: s
 ```
 
 | Level | Use it for |
 |---|---|
-| `-O2` | The default. The best speed for most code. |
-| `-Os` | Code that runs rarely, or a build that has to fit in less memory. On the bench, `-Os` code from LLVM runs within a few percent of its `-O2` code. |
-| `-O3` | Only for code you have measured. It makes code larger, and it can make it much slower: on the bench, LLVM `-O3` runs the inflate decoder 3x slower than `-O2`, because it unrolls a loop that should stay rolled. |
-| `-O1` | Rarely the right choice. |
+| `2` (`-O2`) | The default. The best speed for most code. |
+| `s` (`-Os`) | Code that runs rarely, or a build that has to fit in less memory. On the bench, `-Os` code from LLVM runs within a few percent of its `-O2` code. |
+| `3` (`-O3`) | Only for code you have measured. It makes code larger, and it can make it much slower: on the bench, LLVM `-O3` runs the inflate decoder 3x slower than `-O2`, because it unrolls a loop that should stay rolled. |
+| `1` (`-O1`) | Rarely the right choice. |
 
-You can set a different level for each target, so a hot library can use `-O3`
-while the rest of the game uses `-O2`.
+You can set a different level for each target, so a hot library can use level `3`
+while the rest of the game uses level `2`.
 
 ## 2. Let the linker drop unused code
 
