@@ -39,7 +39,7 @@ core/libsd  ─────┐                     core/libspu2 ─────�
 **`audio`** (world) is a higher-level playback API: load a sound, play it on a channel, or feed PCM to a
 stream for music and video audio. It has an IOP
 driver, `audio.irx`, that drives the SPU2 through `libsd`, and an EE library, `libaudio.a`, that your code
-links. It is licensed AFL-2.0, like the rest of the `world` tier.
+links. It is licensed AFL-2.0.
 
 - **Sounds and channels.** `audio_sound_load_apcm()` uploads an `.adp` file to SPU2 memory and
   `audio_play_sound()` plays it on the first free channel. Each of the 24 channels keeps its own volume, pan
