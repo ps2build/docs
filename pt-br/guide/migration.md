@@ -59,8 +59,9 @@ Todo pacote declara um `tier:`:
 
 - **`core`** - código do ps2sdk (`origin: ps2sdk`) sob licença
   permissiva: kernel, drivers, sistema de arquivos, memória e rede.
-- **`world`** - todo o resto: `ps2sdk-ports`, ports de terceiros,
-  LGPL/GPL/BSD/MIT, sem restrição.
+- **`world`** - todo o resto: `ps2sdk-ports` e ports de terceiros
+  com qualquer licença, GPL e LGPL incluídas. Sem garantia de licença;
+  consulte o `license:` de cada pacote.
 
 `core` exige `origin: ps2sdk` e licença permissiva. Um pacote que não cumpre uma das duas vai para `world`, incluindo alguns
 módulos do ps2sdk original, como alguns módulos de variantes de BIOS.
