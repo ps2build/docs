@@ -24,7 +24,8 @@ Kernel, drivers, sistema de arquivos, memória e rede. A base com licença permi
 
 ## world
 
-Gráficos, áudio, entrada e todo o resto, sem restrição de licença. Vários são ports de projetos
+Gráficos, áudio, entrada e todo o resto. `world` não oferece garantia de licença: cada pacote mantém sua
+própria licença, registrada no seu `package.yaml`, e alguns são GPL ou LGPL. Vários são ports de projetos
 upstream e linkam diretamente àquele upstream. Outros quatro,
 [`audsrv`](https://github.com/ps2build/audsrv),
 [`ps2gl`](https://github.com/ps2build/ps2gl),
