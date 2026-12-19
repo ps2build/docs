@@ -12,9 +12,10 @@ para bibliotecas portadas, o projeto upstream. Um nome sem link ainda não tem f
 A lista corresponde à última release. Para verificar sua própria instalação, use a ferramenta
 `search_packages` do [servidor MCP](/pt-br/guide/mcp).
 
-`ps2build update` mantém os tiers `core` e `world` atualizados. Alguns pacotes `world`, entre eles `audsrv` e `ps2gl`, são mantidos em seus próprios repositórios, com seu
-próprio calendário de releases. Veja [Pacotes
-personalizados](/pt-br/guide/custom-packages) para instalá-los ou publicar o seu.
+`ps2build update` mantém os tiers `core` e `world` atualizados. Desde o `sdk-world` v0.2.0,
+`jpeg`, `ogg`, `vorbis`, `ps2_drivers`, `ps2stuff`, `ps2gl`, `ps2glut` e `SDL2` são compilados em seus próprios repositórios e incluídos na
+release do `sdk-world`, então o `ps2build update` também os instala. O `audsrv` continua sendo publicado separadamente. Veja [Pacotes
+personalizados](/pt-br/guide/custom-packages) para instalá-lo ou publicar o seu.
 
 ## core
 
@@ -26,12 +27,8 @@ Kernel, drivers, sistema de arquivos, memória e rede. A base com licença permi
 
 Gráficos, áudio, entrada e todo o resto. `world` não oferece garantia de licença: cada pacote mantém sua
 própria licença, registrada no seu `package.yaml`, e alguns são GPL ou LGPL. Vários são ports de projetos
-upstream e linkam diretamente àquele upstream. Outros quatro,
-[`audsrv`](https://github.com/ps2build/audsrv),
-[`ps2gl`](https://github.com/ps2build/ps2gl),
-[`ps2glut`](https://github.com/ps2build/ps2gl/tree/master/glut),
-e [`ps2stuff`](https://github.com/ps2build/ps2stuff), são
-mantidos em seus próprios repositórios e publicados de forma
+upstream e linkam diretamente àquele upstream. O [`audsrv`](https://github.com/ps2build/audsrv) é
+mantido em seu próprio repositório e publicado de forma
 independente do `sdk-world`. Veja
 [Pacotes personalizados](/pt-br/guide/custom-packages).
 

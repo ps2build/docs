@@ -12,9 +12,10 @@ for ported libraries, the upstream project. A name with no link has no public so
 The list matches the latest release. To check your own install, use the
 [MCP server](/guide/mcp)'s `search_packages` tool.
 
-`ps2build update` keeps the `core` and `world` tiers current. Some `world` packages, including `audsrv` and `ps2gl`, are
-maintained in their own repositories with their own release schedule. See
-[Custom packages](/guide/custom-packages) to install them or publish your own.
+`ps2build update` keeps the `core` and `world` tiers current. Since `sdk-world` v0.2.0,
+`jpeg`, `ogg`, `vorbis`, `ps2_drivers`, `ps2stuff`, `ps2gl`, `ps2glut` and `SDL2` are built in their own repositories and ship in the
+`sdk-world` release, so `ps2build update` installs them too. `audsrv` is still released on its own. See
+[Custom packages](/guide/custom-packages) to install it or publish your own.
 
 ## core
 
@@ -26,12 +27,8 @@ Kernel, drivers, filesystem, memory and networking. The permissively licensed ba
 
 Graphics, audio, input and everything else. `world` makes no license guarantee: each package keeps its own
 license, recorded in its `package.yaml`, and some are GPL or LGPL. Several are ports of upstream
-projects and link to the upstream directly. Four others,
-[`audsrv`](https://github.com/ps2build/audsrv),
-[`ps2gl`](https://github.com/ps2build/ps2gl),
-[`ps2glut`](https://github.com/ps2build/ps2gl/tree/master/glut),
-and [`ps2stuff`](https://github.com/ps2build/ps2stuff), are
-maintained in their own repositories and released independently of `sdk-world`. See [Custom
+projects and link to the upstream directly. [`audsrv`](https://github.com/ps2build/audsrv) is
+maintained in its own repository and released independently of `sdk-world`. See [Custom
 packages](/guide/custom-packages).
 
 <PackageList :items="pkgs.world" />
