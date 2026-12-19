@@ -24,7 +24,8 @@ Kernel, drivers, filesystem, memory and networking. The permissively licensed ba
 
 ## world
 
-Graphics, audio, input and everything else, with no license restriction. Several are ports of upstream
+Graphics, audio, input and everything else. `world` makes no license guarantee: each package keeps its own
+license, recorded in its `package.yaml`, and some are GPL or LGPL. Several are ports of upstream
 projects and link to the upstream directly. Four others,
 [`audsrv`](https://github.com/ps2build/audsrv),
 [`ps2gl`](https://github.com/ps2build/ps2gl),

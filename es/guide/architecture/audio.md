@@ -39,7 +39,7 @@ core/libsd  ─────┐                     core/libspu2 ─────�
 **`audio`** (world) es una API de reproducción de más alto nivel: carga un sonido, reprodúcelo en un canal o envía PCM a un
 stream para el audio de música y video. Tiene un driver
 IOP, `audio.irx`, que maneja el SPU2 a través de `libsd`, y una biblioteca EE, `libaudio.a`, que tu código
-enlaza. Su licencia es AFL-2.0, como el resto del tier `world`.
+enlaza. Su licencia es AFL-2.0.
 
 - **Sonidos y canales.** `audio_sound_load_apcm()` sube un archivo `.adp` a la memoria del SPU2 y
   `audio_play_sound()` lo reproduce en el primer canal libre. Cada uno de los 24 canales conserva su propio volumen, pan

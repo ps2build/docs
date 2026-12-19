@@ -38,26 +38,13 @@ while the rest of the game uses level `2`.
 (`-ffunction-sections`) and links with `--gc-sections`, so functions that
 nothing calls are left out of the ELF. You get this without doing anything.
 
-## 3. Link-time optimization
-
-Link-time optimization (LTO) lets the compiler inline and remove code across
-source files.
-
-- **GCC:** add `-flto` to `opt`, for example `opt: -O2 -flto`. This builds and
-  runs correctly on the console.
-- **LLVM:** not supported yet. The LLVM linker, `ld.lld`, treats LTO objects
-  for any 64-bit MIPS CPU as 64-bit ELF, and does not recognise the n32 ABI
-  that EE code uses, so it rejects them. This affects every MIPS n32 target,
-  not only the PS2, so the fix goes to upstream LLVM first. With the fix
-  applied, `opt: -O2 -flto` builds and runs correctly on the console.
-
-## 4. Profile-guided optimization
+## 3. Profile-guided optimization
 
 Profile-guided optimization (PGO) is not available for the EE with either
 toolchain yet: neither ships a profiling runtime that can write a profile back
 from the console.
 
-## 5. Measure before and after
+## 4. Measure before and after
 
 The PS2 tells you how fast code is better than any rule of thumb. Measure on a
 real console: PCSX2 does not model the caches, so its timings can point the
@@ -101,7 +88,7 @@ unsigned int time_best_of_3(void (*fn)(void))
   the triangle rasterizer varies by up to 7% between boots, while three runs in
   one boot agree. Run each build on a few boots and compare the fastest.
 
-## 6. Change the code
+## 5. Change the code
 
 When the compiler settings run out, the biggest gains come from how the code
 uses memory. On the bench, a change to the source made a particle update 6x
