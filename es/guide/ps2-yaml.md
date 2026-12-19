@@ -65,7 +65,7 @@ una sola vez.
 | `libs` | target | Bibliotecas extra y/o nombres de `ee_lib`/`iop_lib` del mismo archivo (solo `ee`/`iop`) |
 | `headers` | target | Paquetes instalados cuyos headers necesita este target para compilar - sin enlazar. Válido en todo tipo de target, incluidos `ee_lib`/`iop_lib` |
 | `linkfile` | target | Sobrescribe el script de enlazado por defecto (solo `ee`/`iop`) |
-| `opt` | target | Sobrescribe el flag de optimización (por defecto `-O2` en ee, `-Os` en iop) |
+| `opt` | target | Nivel de optimización: `0`, `1`, `2`, `3`, `s`, `z` o `g` (por defecto `2` en ee, `s` en iop). Pon los demás flags en `cflags` y `ldflags`. La forma antigua, como `-O2`, funciona y da un aviso. |
 | `debug` | target | Añade `-gdwarf-2 -gz` |
 | `embed_irx` | target | Solo `ee` - targets `iop` a incrustar vía `bin2c` |
 | `output_bin` | target | Solo `ee` - también emite un `.bin` plano |

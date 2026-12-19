@@ -69,7 +69,7 @@ If two `ee` targets embed the same `iop` module, it is built once.
 | `libs` | target | Extra libraries and/or same-file `ee_lib`/`iop_lib` names (`ee`/`iop` only) |
 | `headers` | target | Installed packages whose headers this target compiles against - no linking. Valid on every target type, including `ee_lib`/`iop_lib` |
 | `linkfile` | target | Override the default linker script (`ee`/`iop` only) |
-| `opt` | target | Override the optimization flag (default `-O2` ee, `-Os` iop) |
+| `opt` | target | Optimization level: `0`, `1`, `2`, `3`, `s`, `z` or `g` (default `2` ee, `s` iop). Put other flags in `cflags` and `ldflags`. The old form, such as `-O2`, works and gives a warning. |
 | `debug` | target | Add `-gdwarf-2 -gz` |
 | `embed_irx` | target | `ee` only - `iop` targets to embed via `bin2c` |
 | `output_bin` | target | `ee` only - also emit a flat `.bin` |
