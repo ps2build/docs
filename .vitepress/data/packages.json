@@ -113,7 +113,7 @@
     { "name": "xfromserv", "url": "https://github.com/ps2build/sdk-core/tree/main/core/xfromserv" }
   ],
   "world": [
-    { "name": "SDL2", "url": "https://github.com/libsdl-org/SDL" },
+    { "name": "SDL2", "url": "https://github.com/ps2build/SDL2" },
     { "name": "aa", "url": "https://github.com/ps2build/sdk-world/tree/main/aalib" },
     { "name": "audio", "url": "https://github.com/ps2build/sdk-world/tree/main/audio" },
     { "name": "audsrv", "url": "https://github.com/ps2build/sdk-world/tree/main/audsrv-compat" },
